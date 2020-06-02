@@ -1,8 +1,10 @@
 # Welcome to the Heliflight 3D Wiki!
 
-## Heliflight has a Discord server.  You can find it here:  https://discord.gg/3Ys2Z6W
+### Please see the sidebar on the right for HeliFlight documentation.
 
-*BETA TESTING (WARNING)*
+### Heliflight has a Discord server.  You can find it here:  https://discord.gg/3Ys2Z6W
+
+### *BETA TESTING (WARNING)*
 
 Heliflight 3D should be considered BETA software.  Maybe even ALPHA software!  Things are iterating quickly and often break from one commit to the next.  That is simply the nature of the rapid development and testing process it is in the middle of now.  If you cannot afford the money, repair time, or mental anguish involved with a software bug crashing the heli you are considering installing it on, then please just don't do it.  Right now Heliflight is a playground for people looking to build their own high-performance helicopter flight controller from the ground up.  One day it might grow up into a user-friendly combination of hardware and software, but today is not that day!
 
