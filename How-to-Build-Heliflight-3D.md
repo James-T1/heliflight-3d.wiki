@@ -32,3 +32,9 @@ To create a build for the STM32F722 Unified Target:
 
 Now you need to get at the .hex firmware file that has been compiled in the "\home\<username>\src\heliflight-3d\obj\" directory.  Windows has a way to access the Linux subsystem files from Windows Explorer using a fake network share named: 
  \\wsl$\  This requires a fairly new build of Windows 10 to work. There are other ways to access files in WSL also. You will need to do something like this to get at the firmware files you have built in order to flash them to the flight controller.  See more info on accessing files in the WSL subsystem here:  https://devblogs.microsoft.com/commandline/whats-new-for-wsl-in-windows-10-version-1903/
+
+### More info (some may be out-dated):
+
+* https://github.com/betaflight/betaflight/wiki/Building-Betaflight-on-Windows,-the-Linux-subsystem-way
+* https://eecs.blog/compiling-betaflight-cleanflight-firmware-for-your-multirotor/
+* https://hub.docker.com/r/betaflight/betaflight-build/
