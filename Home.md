@@ -27,7 +27,9 @@ After Flashing but before configuring, go into the CLI and "Dump" the settings. 
 - If you can't find something in this Wiki then please try the Betaflight wiki or the [docs](https://github.com/James-T1/heliflight-3d/tree/master/docs) directory as another source for information. Note: includes some documentation from Cleanflight (and lots from Betaflight)
 
 ## Tools
-Currently Heliflight uses Betaflight Configurator from Betaflight version 4.1.2.  Some things don't work (VTX tab), and other things are only accessible from the command line (CLI).  Most of the helicopter-specific configuration is done in the CLI for now.
+Currently Heliflight uses Betaflight Configurator version 10.6.0.  Some things don't work (VTX tab), and other things are only accessible from the command line (CLI).  Most of the helicopter-specific configuration is done in the CLI for now.
+
+The download links for version 10.6.0 is at the bottom of this page:  https://github.com/betaflight/betaflight-configurator/releases/tag/10.6.0
 
 ## Firmware Releases
 Firmware must be built by the user.  Or if you have a standard flight controller board that supports a unified target like STM32F7X2, you might ask a developer nicely on Discord for a compiled version.  But honestly, 10% the fun is saying you compiled it yourself straight from the source code.
