@@ -32,7 +32,9 @@ Currently Heliflight uses Betaflight Configurator version 10.6.0.  Some things d
 The download links for version 10.6.0 is at the bottom of this page:  https://github.com/betaflight/betaflight-configurator/releases/tag/10.6.0
 
 ## Firmware Releases
-Firmware must be built by the user.  Or if you have a standard flight controller board that supports a unified target like STM32F7X2, you might ask a developer nicely on Discord for a compiled version.  But honestly, 10% the fun is saying you compiled it yourself straight from the source code.  See more here:  https://github.com/James-T1/heliflight-3d/wiki/How-to-Build-Heliflight-3D
+Firmware must be built by the user.  Or if you have a standard flight controller board that supports a unified target like STM32F7X2, you might ask a developer nicely on Discord for a compiled version.  But honestly, 10% the fun is saying you compiled it yourself straight from the source code.  
+
+See more here:  https://github.com/James-T1/heliflight-3d/wiki/How-to-Build-Heliflight-3D
 
 ## BlackBox Viewer
 Heliflight uses a custom fork of the Betaflight Blackbox Log Viewer.  The Readme file in that repo tells you how to get it running.  Note that some "unnecessary" features like Video overlay and CSV log export won't work without other dependencies being installed, or a full Yarn build:
