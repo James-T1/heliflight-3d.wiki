@@ -1,4 +1,4 @@
-# Servo setup in Heliflight 3D
+# Servo setup & Servo mixing
 
 ### NOTES:
 * It is important that you setup the initial servo min/max/center parameters before connecting your servos to Heliflight and powering them on, as improper output commands for an extended period of time could cause some servos to be damaged.
