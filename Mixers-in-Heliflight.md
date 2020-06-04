@@ -21,7 +21,7 @@ The motor mixer will use other settings depending on the ESC protocol chosen by 
 
 ### Servo Mixer (smix)
 
-To see detailed information on setting up the Servo mixer rules, please see the "Servo Setup & Servo Mixing" wiki page.
+To see detailed information on setting up the Servo mixer rules, please see the [**Servo Setup & Servo Mixing**](https://github.com/James-T1/heliflight-3d/wiki/Servo-setup-&-Servo-mixing) wiki page.
 
 ### More Info
 
