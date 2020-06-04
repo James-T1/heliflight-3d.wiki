@@ -51,9 +51,17 @@ Initially you should set the servo outputs limits to the maximum range of your s
 
 In order to set the servo limits you will need to override the servo mixer inputs that are driven by the outputs from the PID controller and Collective RC command.  Heliflight has a CLI command to facilitate this process.  Simply type into the CLI:  `servo_input_override ON`.  This will override all of the inputs to the servo mixer to "0".
 
-Now you can adjust the position of each servo using the "servo_position" CLI command.  Type `servo_position` by itself to see the position of each servo.  Then type `servo_position <servo #> <offset>` to move the servo to a new position.  The offset value is a positive or negative number that will be added to the center position of the servo.  Adjust this value until the servo binds, and then back it off just a bit.  You can rapidly change this value by first setting it in the CLI and then using the up-arrow key on your keyboard to bring the previous command back up.  Simply backspace 2-3 times and then type in the new setting you want until you find the proper setting.  Note that the `servo_position` command will not drive a servo past the output limit configured with the `servo` command discussed above.  That is why you need to be sure that the output limits are initially set to the manufacturer's specified limits for your servos before you begin finding the min/max values appropriate for your particular helicopter.
+Now you can adjust the position of each servo using the "servo_position" CLI command.  Type `servo_position` by itself to see the position of each servo.  Then type `servo_position <servo #> <offset>` to move the servo to a new position.  The offset value is a positive or negative number that will be added to the center position of the servo.  Adjust this value until the servo just begins to bind, and then back it off just a bit.  You can rapidly change this value by first setting it in the CLI and then using the up-arrow key on your keyboard to bring the previous command back up.  Simply backspace 2-3 times and then type in the new setting you want until you find the proper setting.  Note that the `servo_position` command will not drive a servo past the output limit configured with the `servo` command discussed above.  That is why you need to be sure that the output limits are initially set to the manufacturer's specified limits for your servos before you begin finding the min/max values appropriate for your particular helicopter.
 
 After you have found a minimum or maximum offset value for a servo, type `servo_position` and note that raw output value for that servo.  Do this to find the min and max limits for each servo, and then go back and use the `servo` command discussed earlier to permanently set the min and max values for each servo output.
+
+This is also a good time to find the center position of the tail servo.  Zero pitch is a fine setting for the tail servo center position.  It is also okay to have a little bit of pitch so long as it is in the direction that offsets the torque of the main motor.  Otherwise the tail may hunt a bit during spool-up until the integral term can find the right amount of offset.
+
+As an example, after finding the minimum and maximum servo limits your new servo settings might be:
+* `servo 2 1020 2020 1488 100 -1`
+* `servo 3 1070 1870 1536 100 -1`
+* `servo 4 1170 1970 1540 100 -1`
+* `servo 5 610 855 732 100 -1`
 
 ### CCPM mixing (servo mixing)
 
