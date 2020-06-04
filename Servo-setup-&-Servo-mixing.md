@@ -28,7 +28,7 @@ Servo update frequency is set with the `servo_pwm_rate` command.  At this time a
 
 NOTE:  The command `set servo_center_pulse` still exists in the settings file, but is not actually used by the code at this time.  Do not be alarmed by whatever it is set to.
 
-### Servo output limits & center position
+### Servo output limits
 
 Servo output min/max limits and center position are set with the "servo" CLI command.  This "servo" command uses the same servo output numbering used by the "smix" command, which is to say that it starts with "2" instead of "1" like the servo resource assignments do.  You will typically be changing the servo positions for servos 2 through 5.  You must however have "fake" servo settings for servos 0 and 1, otherwise the rules for servos 2-5 will not be evaluated by the mixer and the result will be no servo outputs.
 
@@ -58,10 +58,12 @@ After you have found a minimum or maximum offset value for a servo, type `servo_
 This is also a good time to find the center position of the tail servo.  Zero pitch is a fine setting for the tail servo center position.  It is also okay to have a little bit of pitch so long as it is in the direction that offsets the torque of the main motor.  Otherwise the tail may hunt a bit during spool-up until the integral term can find the right amount of offset.
 
 As an example, after finding the minimum and maximum servo limits your new servo settings might be:
-* `servo 2 1020 2020 1488 100 -1`
-* `servo 3 1070 1870 1536 100 -1`
-* `servo 4 1170 1970 1540 100 -1`
+* `servo 2 1020 2020 1520 100 -1`
+* `servo 3 1070 1870 1520 100 -1`
+* `servo 4 1170 1970 1520 100 -1`
 * `servo 5 610 855 732 100 -1`
+
+Save your work in the CLI using the "save" command.
 
 ### CCPM mixing (servo mixing)
 
@@ -122,6 +124,12 @@ In order to set the center position on your servos so that the swashplate is lev
 The servo_input_override command will override the inputs from the PID controller and receiver and set them to zero for the Roll, Pitch, Yaw, and Collective inputs.  If you have set your servo center positions properly per the manufacturer's specifications using the "servo" command, this state will be the "center" position of your servos, and ideally the servo horn alignment and linkages on the helicopter will be setup so that this corresponds to zero collective pitch at the blade grips and a level swashplate.  If you have a setup tool like the Soko Helical, now is the time to mount it in the blade grips and get to work on it's setup process.  If you do not have a pitch tool, then the swashplate can easily be leveled by putting a zip tie around the main shaft and cutting it off just above the swashplate balls.
 
 From here the setup is similar to any other flybarless controller.  The first step is to set the servo horn positions so that the linkage arms make a 90-degree angle to the servo arm.  Once this is set, evaluate your swashplate for level and check for zero collective pitch.  Rotate the servo horns and/or adjust the linkages so that the swashplate is level and you achieve zero collective pitch.  Once you cannot adjust the helicopter mechanically any further, use the "servo_position <servo> <offset>" command to move each servo until the swashplate is level.  Now type "servo_position" and note the raw position of each servo.  Take that raw position for each servo and update the servo output settings using the "servo" command.
+
+As an example, after finding the minimum and maximum servo limits your new servo settings might be:
+* `servo 2 1020 2020 1520 100 -1`
+* `servo 3 1070 1870 1520 100 -1`
+* `servo 4 1170 1970 1520 100 -1`
+* `servo 5 610 855 732 100 -1`
 
 Save your work in the CLI using the "save" command.  Now your flight controller should reboot with the swashplate level and at zero pitch when the sticks are centered.
 
