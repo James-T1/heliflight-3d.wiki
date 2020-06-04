@@ -1,6 +1,8 @@
 # Welcome to the Heliflight 3D Wiki!
 
-### Please see the sidebar on the right for HeliFlight documentation.
+### Please see the sidebar on the right for detailed HeliFlight setup documentation.
+
+***
 
 ### Heliflight has a Discord server.  You can find it here:  https://discord.gg/3Ys2Z6W
 
@@ -36,7 +38,7 @@ Firmware must be built by the user.  Or if you have a standard flight controller
 
 See more here:  https://github.com/James-T1/heliflight-3d/wiki/How-to-Build-Heliflight-3D
 
-## BlackBox Viewer
+## BlackBox Log Viewer
 Heliflight uses a custom fork of the Betaflight Blackbox Log Viewer.  The Readme file in that repo tells you how to get it running.  Note that some "unnecessary" features like Video overlay and CSV log export won't work without other dependencies being installed, or a full Yarn build:
 https://github.com/James-T1/hf3d-blackbox-log-viewer
 
