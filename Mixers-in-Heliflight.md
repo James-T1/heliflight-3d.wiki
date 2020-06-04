@@ -19,6 +19,8 @@ Second, Heliflight will check the `spoolup_time` setting to see if it needs to s
 
 The motor mixer will use other settings depending on the ESC protocol chosen by the user.  Standard PWM protocol uses `min_command` and `max_command` values to determine what the output PWM value will be.  The `min_throttle` command is not used for the main motor in Helflight for safety reasons.  The `min_command` value will always be the lowest output value for the main motor.  The DSHOT protocol uses the `dshot_idle_value` setting to set the minimum motor command while armed, but only for the tail motor.  Again, for safety reasons the main motor will always use the absolute minimum value which corresponds with fully off.
 
+If you need to calibrate the throttle endpoints for your ESC that uses standard PWM control, you can connect to the flight controller via a USB cable and then enter the Motor tab in Configurator.  Enable the motor outputs with the switch and then set the motor 1 slider to whatever position is required by the ESC when it starts up.  Now apply battery power to the ESC (with the blades and/or motor wires disconnected!) and then use the motor 1 slider to change the throttle output to the ESC as required by the ESC manufacturer's process to calibrate the throttle endpoints.  You should only do this AFTER you have set the `min_command` and `max_command` values to your desired setting.
+
 ### Servo Mixer (smix)
 
 To see detailed information on setting up the Servo mixer rules, please see the [**Servo Setup & Servo Mixing**](https://github.com/James-T1/heliflight-3d/wiki/Servo-setup-&-Servo-mixing) wiki page.
