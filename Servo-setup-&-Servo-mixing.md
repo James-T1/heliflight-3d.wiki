@@ -170,11 +170,11 @@ The smix rules for a cyclic input override of 450 on the roll and pitch channels
 * `smix 4 3 1 45 0 0 100 0`
 * `smix 7 4 1 -45 0 0 100 0`
 
-After the FC reboots the servo_input_override will be automatically turned off.  Move the roll and pitch sticks and at maximum and minimum throws you should get the maximum and minimum cyclic values that you desired.
+After the FC reboots the servo_input_override will be automatically turned off.  Move the roll and pitch sticks and ensure that the swashplate still moves in the correct directions.  You may not achieve the full desired cyclic pitch from the stick movements depending on your PID gains and other settings.  This is okay so long as a servo_input_override of 500 for the roll and pitch channels gives the desired cyclic pitch.  It is worth re-checking this in the CLI to ensure you have set the smix rates up properly.
 
 ### Tail servo smix scaling
 
-Scaling the tail servo is not really necessary, however if you want to use similar Yaw axis gains between helicopters then you can scale all of the smix rates to a similar maximum throw range.  I have been scaling my helicopters to "740" maximum.  For example, on my helicopter with a 760us tail servo with min/max range of 610-855us (855-610=245us total range) I scaled it up to 740 by calculating 245/740=0.33.  I then changed the "rate" on my Yaw channel smix rule to -33 instead of -100, which allows me to use similar gains to my Gaui X3 with a 1520us center tail servo with an overall range of 740us.  The alternative would have been to reduce my tail gains on the helicopter with the 760us servo down to 33% of the gains on the Gaui X3.
+Scaling the tail servo is not really necessary, however if you want to use similar Yaw axis gains between helicopters then you can scale the yaw axis smix rate on each helicopter to the same maximum output range.  I have been scaling my helicopters to "740" maximum servo range.  For example, on my helicopter with a 760us tail servo with min/max range of 610-855us (855-610=245us total range) I scaled it to 740 by calculating 245/740=0.33.  I then changed the "rate" on my Yaw channel smix rule to -33 instead of -100, which allows me to use similar gains on that 760us tail servo (overall range of 245us) as I do on my Gaui X3 with a 1520us center tail servo (overall range of 740us).  The alternative would have been to instead reduce my tail gains on the helicopter with the 760us servo down to 33% of the gains on the Gaui X3.
 
 The smix rule for a 0.33 multiplier on the Yaw axis might look like this:
 * `smix 8 5 2 -33 0 0 100 0`
