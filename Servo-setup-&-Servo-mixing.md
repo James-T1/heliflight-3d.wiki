@@ -146,8 +146,8 @@ For example, if the smix rule for the collective input (input 8) on the elevator
 
 The smix rules for a collective input override requirement of 200 might look like this (depending on your servo directions):
 * `smix 0 2 8 -40 0 0 100 0`
-* `smix  8 -40 0 0 100 0`
-* `smix 5 4 8 40 0 0 100 02 3`
+* `smix 2 3 8 -40 0 0 100 0`
+* `smix 5 4 8 40 0 0 100 0`
 
 After the FC reboots the servo_input_override will be automatically turned off.  Move the collective stick and at maximum and minimum throws you should get the maximum and minimum collective values that you desired.
 
