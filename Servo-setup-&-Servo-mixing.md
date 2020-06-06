@@ -123,12 +123,12 @@ In order to set the center position on your servos so that the swashplate is lev
 
 The servo_input_override command will override the inputs from the PID controller and receiver and set them to zero for the Roll, Pitch, Yaw, and Collective inputs.  If you have set your servo center positions properly per the manufacturer's specifications using the "servo" command, this state will be the "center" position of your servos, and ideally the servo horn alignment and linkages on the helicopter will be setup so that this corresponds to zero collective pitch at the blade grips and a level swashplate.  If you have a setup tool like the Soko Helical, now is the time to mount it in the blade grips and get to work on it's setup process.  If you do not have a pitch tool, then the swashplate can easily be leveled by putting a zip tie around the main shaft and cutting it off just above the swashplate balls.
 
-From here the setup is similar to any other flybarless controller.  The first step is to set the servo horn positions so that the linkage arms make a 90-degree angle to the servo arm.  Once this is set, evaluate your swashplate for level and check for zero collective pitch.  Rotate the servo horns and/or adjust the linkages so that the swashplate is level and you achieve zero collective pitch.  Once you cannot adjust the helicopter mechanically any further, use the "servo_position <servo> <offset>" command to move each servo until the swashplate is level.  Now type "servo_position" and note the raw position of each servo.  Take that raw position for each servo and update the servo output settings using the "servo" command.
+From here the setup is similar to any other flybarless controller.  The first step is to set the servo horn positions so that the linkage arms make a 90-degree angle to the servo arm.  Once this is set, evaluate your swashplate for level and check for zero collective pitch.  Rotate the servo horns and/or adjust the linkages so that the swashplate is level and you achieve zero collective pitch.  Once you cannot adjust the helicopter mechanically any further, use the "servo_position <servo> <offset>" command with small positive or negative offsets to move each servo until the swashplate is level.  Now type "servo_position" and note the raw position of each servo.  Take that raw position for each servo and update the center value of the servo output settings using the "servo" command.
 
 As an example, after finding the minimum and maximum servo limits your new servo settings might be:
-* `servo 2 1020 2020 1520 100 -1`
-* `servo 3 1070 1870 1520 100 -1`
-* `servo 4 1170 1970 1520 100 -1`
+* `servo 2 1020 2020 1532 100 -1`
+* `servo 3 1070 1870 1496 100 -1`
+* `servo 4 1170 1970 1515 100 -1`
 * `servo 5 610 855 732 100 -1`
 
 Save your work in the CLI using the "save" command.  Now your flight controller should reboot with the swashplate level and at zero pitch when the sticks are centered.
