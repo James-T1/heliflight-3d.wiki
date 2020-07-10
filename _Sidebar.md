@@ -7,5 +7,4 @@
 * [**Servo Setup & Servo Mixing**](https://github.com/James-T1/heliflight-3d/wiki/Servo-setup-&-Servo-mixing)
 * [**PID Controller Tuning & Flight Settings**](https://github.com/James-T1/heliflight-3d/wiki/PID-Controller-Tuning-&-Flight-Settings)
 * [**Rescue Mode**](https://github.com/James-T1/heliflight-3d/wiki/Rescue-Mode)
-
 * [**Elevator Filter**](https://github.com/James-T1/heliflight-3d/wiki/Elevator-Filter)
