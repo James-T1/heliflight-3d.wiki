@@ -20,8 +20,8 @@ Run these commands inside Linux:
 Ideally from here you would fork the Heliflight repo to your own account on Github and setup "git" to pull the code from your repo.  This requires some configuration in Linux that you will need to do some web searching to get working.  If you don't want to go through all the Github SSH key nonsense and aren't going to push commits to your own branch/contribute to Heliflight, then you can just run the following command:
 * git clone https://github.com/James-T1/heliflight-3d.git
 
-You probably want to switch to whatever the branch is that has the newest development going on.  Initially that has been the "minimum viable product" branch named "mvp-work":
-* git checkout mvp-work
+You probably want to switch to whatever the branch is that has the newest development going on.  Currently that is the "master" branch:
+* git checkout master
 
 Setup the ARM Software Development Kit:
 * cd heliflight-3d
