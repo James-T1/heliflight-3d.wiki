@@ -24,15 +24,13 @@ Each bank has it's own
 
 The CLI settings are the following, each value being an array of 16 integers.
 
-`set gyro_rpm_filter_bank_motor_index = 1,1,...`
-
-`set gyro_rpm_filter_bank_gear_ratio = 1000,500,...`
-
-`set gyro_rpm_filter_bank_filter_q = 250,250,...`
-
-`set gyro_rpm_filter_bank_min_hz = 20,20,...`
-
-`set gyro_rpm_filter_bank_max_hz = 1000,1000,...`
+`
+set gyro_rpm_filter_bank_motor_index = 1,1,...
+set gyro_rpm_filter_bank_gear_ratio = 1000,500,...
+set gyro_rpm_filter_bank_filter_q = 250,250,...
+set gyro_rpm_filter_bank_min_hz = 20,20,...
+set gyro_rpm_filter_bank_max_hz = 1000,1000,...
+`
 
 _motor_index_ selects which motor the RPM information is taken from. Value 0 disables the bank.
 
