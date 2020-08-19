@@ -34,7 +34,7 @@ Each bank has it's own
 
 _motor_index_ selects which motor the RPM information is taken from. Value 0 disables the bank.
 
-_gear_ratio_ defines the speed ratio between the RPM information and the peak frequency (x1000). For example, Trex-450 with 14T pinion and 150T main gear would be `150/14*1000 = 10714`. Further, the main rotor second harmonic would be `150/14*1000/2 = 535`7, etc.
+_gear_ratio_ defines the speed ratio between the RPM information and the peak frequency (x1000). For example, Trex-450 with 14T pinion and 150T main gear would be `150/14*1000 = 10714`. Further, the main rotor second harmonic would be `150/14*1000/2 = 5357`, etc.
 
 _filter_q_ selects the Q-value for the notch filter.
 
