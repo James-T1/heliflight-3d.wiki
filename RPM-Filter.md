@@ -9,20 +9,19 @@ These must be first configured for each motor.
 * Frequency sensor
 * Dshot bidirectional RPM telemetry
 
-The RPM-filter can be turned ON with the feature flag:
-`feature RPM_FILTER`
-
 ## Configuration
 
+The RPM-filter can be turned ON with the feature flag: `feature RPM_FILTER`
+
 There are 16 notch filter banks, each of which can be separately configured to filter out one frequency peak.
-Each bank has it's own
+Each filter bank has it's own
 * RPM source (motor index)
 * Gear / frequency ratio
 * Q-value
 * Min frequency
 * Max frequency
 
-The CLI settings are the following. Each contains 16 values, one for each filter bank, respectively.
+The CLI settings are the following. Each settings contains 16 values, one for each filter bank, respectively.
 
     set gyro_rpm_filter_bank_motor_index = 1,1,...
     set gyro_rpm_filter_bank_gear_ratio = 1000,500,...
@@ -30,9 +29,9 @@ The CLI settings are the following. Each contains 16 values, one for each filter
     set gyro_rpm_filter_bank_min_hz = 20,20,...
     set gyro_rpm_filter_bank_max_hz = 1000,1000,...
 
-_motor_index_ selects which motor the RPM information is taken from. Value 0 disables the bank.
+_motor_index_ selects which motor the RPM information is obtained from. Value 0 disables the bank.
 
-_gear_ratio_ defines the speed ratio between the RPM information and the peak frequency (x1000). For example, Trex-450 with 14T pinion and 150T main gear would be `150/14*1000 = 10714`. Further, the main rotor second harmonic would be `150/14*1000/2 = 5357`, etc.
+_gear_ratio_ defines the speed/frequency ratio between the RPM source and the peak frequency (x1000). For example, Trex-450 with 14T pinion and 150T main gear would be `150/14*1000 = 10714`. Likewise, the main rotor second harmonic would be `150/14*1000/2 = 5357`, etc. This allows arbitrary combinations of harmonics or sub-harmonics.
 
 _filter_q_ selects the Q-value for the notch filter (x100). Typically 150..300.
 
@@ -41,7 +40,11 @@ _min_hz_ sets the minimum allowed frequency for the bank.
 _max_hz_ sets the maximum allowed frequency for the bank.
 
 
-## Examples
+## Filter Configurator Spreadsheet
+
+There is a [Google Spreadsheet](https://docs.google.com/spreadsheets/d/1tSVfp_U6Igt0mhnrdcc2M9zSLgSljWKkE8zxpF7NSio/edit?usp=sharing) for auto-generating the filter configuration.
+
+
 
 
 
