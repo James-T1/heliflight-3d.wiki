@@ -22,6 +22,8 @@ Each bank has it's own
 * Min frequency
 * Max frequency
 
+The CLI settings are the following, each value being an array of 16 integers.
+
 `set gyro_rpm_filter_bank_motor_index = 1,1,...`
 
 `set gyro_rpm_filter_bank_gear_ratio = 1000,500,...`
