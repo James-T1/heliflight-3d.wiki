@@ -12,6 +12,8 @@ These must be first configured for each motor.
 The RPM-filter can be turned ON with the feature flag:
 `feature RPM_FILTER`
 
+## Configuration
+
 There are 16 notch filter banks, each of which can be separately configured to filter out one frequency peak.
 Each bank has it's own
 * RPM source (motor index)
@@ -21,8 +23,27 @@ Each bank has it's own
 * Max frequency
 
 `set gyro_rpm_filter_bank_motor_index = 1,1,0,0,...`
+
 `set gyro_rpm_filter_bank_gear_ratio = 1000,1000,0,0,...`
+
 `set gyro_rpm_filter_bank_filter_q = 250,250,250,250,...`
+
 `set gyro_rpm_filter_bank_min_hz = 20,20,0,0,...`
+
 `set gyro_rpm_filter_bank_max_hz = 1000,1000,1000,1000,...`
+
+_motor_index_ selects which motor the RPM information is taken from. Value 0 disables the bank.
+
+_gear_ratio_ defines the speed ratio between the RPM information and the peak frequency (x1000). For example, Trex-450 with 14T pinion and 150T main gear would be 150/14*1000 = 10714. Further, the main rotor second harmonic would be 150/14*1000/2 = 5357, etc.
+
+_filter_q_ selects the Q-value for the notch filter.
+
+_min_hz_ sets the minimum allowed frequency for the bank.
+
+_max_hz_ sets the maximum allowed frequency for the bank.
+
+
+## Examples
+
+
 
